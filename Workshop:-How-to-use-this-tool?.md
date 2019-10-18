@@ -1,0 +1,28 @@
+# General information
+## Organization
+* Duration: 3 hours
+* Number of participants: up to 8, plus organizer
+* Room equipment: White board or flipchart, TV screen or projector
+
+## Agenda
+* Introduction and expectations (20 min)
+* What the tool can do (20 min)
+* Workflow and algorithm (45 min)
+* Break (10 min)
+* User settings, database (40 min)
+* Documentation (20 min)
+* Open questions (25 min)
+
+## Preparation (participants)
+For an active participation, we recommend that you...
+* install conda and clone the repository on your computer,
+* download the folder with the examples to be used in the workshop.
+You can test whether everything is fine by going through these steps:
+* ...
+
+If you encounter any issues, please contact Kais Siala <kais.siala@tum.de>.
+You can also attend the workshop without installing the software, but you will not be able to run the experiments on your computer.
+
+## Preparation (organizer)
+* Prepare examples (e.g. Ghana and/or Ecuador): run the scripts for these countries and compress the output in one RAR file.
+* Create a separate branch for each example, with the corresponding settings in config.py and runme.py.
