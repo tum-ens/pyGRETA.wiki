@@ -5,13 +5,13 @@
 * Room equipment: White board or flipchart, TV screen or projector
 
 ## Agenda
-* Introduction and expectations (20 min)
-* What the tool can do (20 min)
-* Workflow and algorithm (45 min)
+* T0 Introduction and expectations (20 min)
+* T1 What the tool can do (20 min)
+* T2 Workflow and algorithm (45 min)
 * Break (10 min)
-* User settings, database (40 min)
-* Documentation (20 min)
-* Open questions (25 min)
+* T3 User settings, database (40 min)
+* T4 Documentation (20 min)
+* T5 Open questions (25 min)
 
 ## Preparation (participants)
 For an active participation, we recommend that you...
