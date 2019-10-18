@@ -8,9 +8,9 @@
 1. Self-introduction (organizer and participants)
 2. Questions to participants:
   * **For which research questions do you plan to use the tool?**
-  Open question - 
+  (open question)
   * **What do you want to learn today?**
-  Use a point system (see below).
+  (point system).
 3. Context
   * Origin of the tool (master's thesis on solar and wind potential in ASEAN)
   * Limitation of existing tools: Janker's DB (regions, MERRA-2, user-friendliness, openness), renewables.ninja (regions, technologies)
