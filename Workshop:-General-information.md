@@ -26,7 +26,9 @@ For an active participation, we recommend that you...
 `$ conda env create -f ren_ts.yml`
 
 `$ conda activate ren_ts`
-* download the folder with the examples to be used in the workshop and put it in the same folder as the repository.
+* download the folder with the examples to be used in the workshop and put it in the same folder as the repository:
+
+https://syncandshare.lrz.de/getlink/fiHYsEHxgJBhM342MJhQKg3E/
 
 You can test whether everything is fine by going through these steps:
 
@@ -40,5 +42,5 @@ If you encounter any issues, please contact Kais Siala <kais.siala@tum.de>.
 You can also attend the workshop without installing the software, but you will not be able to run the experiments on your computer.
 
 ## Preparation (organizer)
-* Prepare examples (e.g. Ghana and/or Ecuador): run the scripts for these countries and compress the output in one RAR file.
+* Prepare examples (e.g. Ghana and/or Ecuador): run the scripts for these countries and compress the output in one RAR file / send a link to a shared folder.
 * Create a separate branch for each example, with the corresponding settings in config.py and runme.py.
