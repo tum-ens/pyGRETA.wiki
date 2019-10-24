@@ -15,11 +15,12 @@
 
 ## Preparation (participants)
 For an active participation, we recommend that you...
-* install conda and clone the repository on your computer
+* install conda, choose a directory where you would like to have the repository and start a command promt there
+* clone the repository on your computer:
 
 `$ ~\directory-of-my-choice> git clone https://github.com/tum-ens/renewable-timeseries.git`
 
-* install the environment (eventually edit the prefix to point to your conda envs folder)
+* install the environment (warning: eventually edit the prefix to point to your conda envs folder)
 
 `$ cd renewable-timeseries\env\`
 
