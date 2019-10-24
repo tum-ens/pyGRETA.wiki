@@ -19,7 +19,7 @@ For an active participation, we recommend that you...
 
 `$ ~\directory-of-my-choice> git clone https://github.com/tum-ens/renewable-timeseries.git`
 
-* install the environment
+* install the environment (eventually edit the prefix to point to your conda envs folder)
 
 `$ cd renewable-timeseries\env\`
 
