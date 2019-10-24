@@ -39,6 +39,8 @@ You can test whether everything is fine by going through these steps:
 
 `$ python runme.py`
 
+Software recommendations: QGIS, Notepad++
+
 If you encounter any issues, please contact Kais Siala <kais.siala@tum.de>.
 You can also attend the workshop without installing the software, but you will not be able to run the experiments on your computer.
 
