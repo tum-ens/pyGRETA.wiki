@@ -15,10 +15,26 @@
 
 ## Preparation (participants)
 For an active participation, we recommend that you...
-* install conda and clone the repository on your computer,
-* download the folder with the examples to be used in the workshop.
+* install conda and clone the repository on your computer
+
+`$ ~\directory-of-my-choice> git clone https://github.com/tum-ens/renewable-timeseries.git`
+
+* install the environment
+
+`$ cd renewable-timeseries\env\`
+
+`$ conda env create -f ren_ts.yml`
+
+`$ conda activate ren_ts`
+* download the folder with the examples to be used in the workshop and put it in the same folder as the repository.
+
 You can test whether everything is fine by going through these steps:
-* ...
+
+`~\directory-of-my-choice\renewable-timeseries> git checkout Ghana_example`
+
+`$ conda activate ren_ts`
+
+`$ python runme.py`
 
 If you encounter any issues, please contact Kais Siala <kais.siala@tum.de>.
 You can also attend the workshop without installing the software, but you will not be able to run the experiments on your computer.
