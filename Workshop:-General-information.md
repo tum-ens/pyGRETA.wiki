@@ -37,6 +37,8 @@ You can test whether everything is fine by going through these steps:
 
 `$ conda activate ren_ts`
 
+`$ cd code`
+
 `$ python runme.py`
 
 Software recommendations: QGIS, Notepad++
