@@ -50,3 +50,13 @@ You do not need to use the code (*but you can*) if:
 * You do not need to exclude unsuitable areas - use the [Global Solar Atlas](https://globalsolaratlas.info/) or [Global Wind Atlas](https://globalwindatlas.info/)
 * You only need time series for specific points - use other webtools such as [Renewables.ninja](https://www.renewables.ninja/)
 * You only need time series for administrative divisions (countries, NUTS-2, etc.), for which such data is readily available - see [Renewables.ninja](https://www.renewables.ninja/) or [EMHIRES](https://ec.europa.eu/jrc/en/scientific-tool/emhires)
+
+## Overall concept
+
+The user defines the region of interest, the geographic **scope** of their work. This is done through a shapefile, for which only the bounding box actually matters.
+
+In the first part of the code, everything will be done for this scope (generating input maps and potential maps). This is rather slow, but is done only once for a given set of technology characteristics.
+
+In the second part, the user defines **subregions** of interest. In case the scope is Europe, the subregions could be a shapefile of all European countries, or a shapefile of mega-regions (Iberian peninsula, Scandinavia), or a shapefile of one small region (Black forest, Garching, TUM campuses). Anything within the scope... well, not exactly. It can exceed the scope, but the parts outside of the scope will be cropped out (maybe you are interested in Europe but do not need the Azores or the Canary islands, which technically belong to European countries...). This step is fast and is meant to be done many times, provided that the first step is done. Statistical reports and time series for each subregion are generated at this step.
+
+The third step is advanced and includes a linear regression to combine the time series and match a given shape and FLH value, or to group them in categories (high wind / low wind, for example).
