@@ -18,11 +18,11 @@ For an active participation, we recommend that you...
 * install conda, choose a directory where you would like to have the repository and start a command promt there
 * clone the repository on your computer:
 
-`$ ~\directory-of-my-choice> git clone https://github.com/tum-ens/renewable-timeseries.git`
+`$ ~\directory-of-my-choice> git clone https://github.com/tum-ens/pyGRETA.git`
 
 * install the environment (warning: eventually edit the prefix to point to your conda envs folder)
 
-`$ cd renewable-timeseries\env\`
+`$ cd pyGRETA\env\`
 
 `$ conda env create -f ren_ts.yml`
 
@@ -33,7 +33,7 @@ https://syncandshare.lrz.de/getlink/fiHYsEHxgJBhM342MJhQKg3E/
 
 You can test whether everything is fine by going through these steps:
 
-`~\directory-of-my-choice\renewable-timeseries> git checkout Ghana_example`
+`~\directory-of-my-choice\pyGRETA> git checkout Australia_example`
 
 `$ conda activate ren_ts`
 
